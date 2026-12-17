@@ -12,3 +12,12 @@ this graphic look cool so i added this in pcb
 
 
 BOM:
+
+Components
+Designator	Component	Footprint	Quantity	Value	LCSC Part #
+C1	Capacitor	0603	1	220nF	—
+D1	LED	0805	1	LED	—
+R1	Resistor	0603	1	47Ω	—
+U1	NFC Tag IC	XQFN-8	1	NT3H2111W0FHKH	C710403
+
+Pcb cost
