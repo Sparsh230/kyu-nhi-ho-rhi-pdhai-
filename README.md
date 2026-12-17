@@ -1,8 +1,8 @@
 # Kyu Nhi Ho Rhi Pdhai?
 
-A meme-inspired NFC PCB keychain featuring the phrase **“Kyu Nhi Ho Rhi Pdhai?”**, which means **“Why aren't you studying?”**
+A meme-inspired NFC PCB keychain featuring the phrase **“Kyu Nhi Ho Rhi Pdhai?”**, which means **“Why aren't you studying?”** 
 
-The design references a popular Indian meme featuring Alakh Pandey.
+The design references a popular Indian meme featuring Alakh Pandey.  Alakh pandey is famous teacher in india
 
 <img width="917" height="767" alt="Kyu Nhi Ho Rhi Pdhai? PCB keychain" src="https://github.com/user-attachments/assets/3ac4fd33-f12d-40e3-b829-095ca8acfae0" />
 
