@@ -25,6 +25,24 @@ This project is a custom NFC PCB keychain based on an NT3H2111 NFC tag IC. The L
 Cost 4$
 
 
+
+
+##Images:
+
+
+Schmatic
+
+<img width="987" height="535" alt="Screenshot 2026-12-17 125731" src="https://github.com/user-attachments/assets/edb6f2d5-195f-4678-8d75-ea72d5c40428" />
+
+
+PCB
+<img width="781" height="585" alt="Screenshot 2026-12-17 125748" src="https://github.com/user-attachments/assets/6d98f29c-243c-4738-a9df-ab919727816a" />
+
+
+3d model:
+<img width="917" height="767" alt="Screenshot 2026-12-17 122940" src="https://github.com/user-attachments/assets/edaf0c71-b776-42dc-970e-db3361bbbd9c" />
+
+
 ## Project Files
 
 - `NFC-business-card-PCB.kicad_pcb` - KiCad PCB layout
