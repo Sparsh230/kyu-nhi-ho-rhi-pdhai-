@@ -19,6 +19,12 @@ This project is a custom NFC PCB keychain based on an NT3H2111 NFC tag IC. The L
 | R1 | Resistor | 0603 | 1 | 47 Ω | — |
 | U1 | NFC Tag IC | XQFN-8 | 1 | NT3H2111W0FHKH | C710403 |
 
+
+<img width="1828" height="537" alt="Screenshot 2026-12-17 125550" src="https://github.com/user-attachments/assets/10d6488a-2009-48c2-b5b4-2d1a5c24012a" />
+
+Cost 4$
+
+
 ## Project Files
 
 - `NFC-business-card-PCB.kicad_pcb` - KiCad PCB layout
